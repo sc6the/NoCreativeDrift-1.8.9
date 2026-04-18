@@ -1,0 +1,15 @@
+[
+  {
+    "modid": "nocreativedrift",
+    "name": "No Creative Drift",
+    "description": "Removes drift during creative flight. Ported from DarkPred/NoCreativeDrift to Forge 1.8.9.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "https://github.com/DarkPred/NoCreativeDrift",
+    "authorList": ["DarkPred (original)", "1.8.9 port"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
